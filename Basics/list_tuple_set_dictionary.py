@@ -1,4 +1,3 @@
-
 # Lists, Tuples, Sets and Dictionaries
 
 # 1. List
@@ -56,7 +55,7 @@ for name, marks in student_marks.items():
     print(name, ":", marks)
 
 # Find student with highest marks
-topper = max(student_marks, key=student_marks.get)
+topper = max(student_marks, key=lambda name: student_marks[name])
 
 print("Topper:", topper)
 print("Highest marks:", student_marks[topper])
